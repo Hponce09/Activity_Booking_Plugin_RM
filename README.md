@@ -63,5 +63,5 @@ Proyecto desarrollado en colaboración con un compañero de prácticas bajo la s
 ## 👤 Mi perfil
 
 **Tu Nombre**
-- GitHub: [@tu-usuario](https://github.com/tu-usuario)
-- LinkedIn: [linkedin.com/in/tu-perfil](https://linkedin.com/in/tu-perfil)
+- GitHub: https://github.com/Hponce09
+- LinkedIn: https://www.linkedin.com/in/harold-andres-ponce-pachon-19570b339/
